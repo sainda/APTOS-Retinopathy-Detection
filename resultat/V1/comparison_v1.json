@@ -1,0 +1,10 @@
+{
+    "piste_1_best_val_acc": 0.48840381991814463,
+    "piste_2_best_val_acc": 0.5034106412005457,
+    "acc_improvement": 0.01500682128240105,
+    "piste_1_best_f1": 0.3626699986057022,
+    "piste_2_best_f1": 0.39735815740801683,
+    "f1_improvement": 0.03468815880231463,
+    "final_accuracy": 0.5034106412005457,
+    "final_f1_macro": 0.39735815740801683
+}

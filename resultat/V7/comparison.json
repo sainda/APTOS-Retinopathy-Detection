@@ -1,0 +1,18 @@
+{
+    "stage1_best_val_acc": 0.4665757162346521,
+    "stage1_best_f1": 0.35185535828375697,
+    "stage1_best_qwk": 0.31976771363609546,
+    "stage2_best_val_acc": 0.47203274215552526,
+    "stage2_best_f1": 0.3622097910313471,
+    "stage2_best_qwk": 0.3767029987955419,
+    "default_threshold_accuracy": 0.45702592087312416,
+    "default_threshold_f1_macro": 0.35851566840226434,
+    "default_threshold_qwk": 0.3767029987955419,
+    "best_threshold": 0.475,
+    "best_threshold_accuracy": 0.4583901773533424,
+    "best_threshold_f1_macro": 0.3648101849775176,
+    "best_threshold_qwk": 0.38235965183761156,
+    "tta_accuracy": 0.4693042291950887,
+    "tta_f1_macro": 0.3817390215021635,
+    "tta_qwk": 0.4340015895781586
+}

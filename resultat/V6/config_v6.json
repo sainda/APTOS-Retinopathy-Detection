@@ -1,0 +1,38 @@
+{
+    "seed": 42,
+    "img_size": 300,
+    "batch_size": 16,
+    "epochs_stage_1": 10,
+    "epochs_stage_2": 18,
+    "device": "cuda",
+    "num_classes": 5,
+    "num_thresholds": 4,
+    "class_names": [
+        "Mild",
+        "Moderate",
+        "No_DR",
+        "Proliferate_DR",
+        "Severe"
+    ],
+    "class_to_idx": {
+        "Mild": 0,
+        "Moderate": 1,
+        "No_DR": 2,
+        "Proliferate_DR": 3,
+        "Severe": 4
+    },
+    "train_size": 2929,
+    "val_size": 733,
+    "model": "EfficientNet-B3",
+    "version": "APTOS_V6_Ordinal",
+    "dataset_path": "/kaggle/input/datasets/sovitrath/diabetic-retinopathy-224x224-2019-data",
+    "data_dir": "/kaggle/input/datasets/sovitrath/diabetic-retinopathy-224x224-2019-data/colored_images",
+    "preprocessing": "black border crop + CLAHE",
+    "loss": "BCEWithLogitsLoss ordinal",
+    "metrics": [
+        "accuracy",
+        "macro_f1",
+        "quadratic_weighted_kappa"
+    ],
+    "tta": "normal + horizontal flip + rotation +5 -5"
+}

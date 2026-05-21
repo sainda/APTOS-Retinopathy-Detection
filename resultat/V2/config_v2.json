@@ -1,0 +1,30 @@
+{
+    "seed": 42,
+    "img_size": 224,
+    "batch_size": 32,
+    "epochs_p1": 10,
+    "epochs_p2": 15,
+    "device": "cuda",
+    "num_classes": 5,
+    "class_names": [
+        "Mild",
+        "Moderate",
+        "No_DR",
+        "Proliferate_DR",
+        "Severe"
+    ],
+    "class_to_idx": {
+        "Mild": 0,
+        "Moderate": 1,
+        "No_DR": 2,
+        "Proliferate_DR": 3,
+        "Severe": 4
+    },
+    "train_size": 2929,
+    "val_size": 733,
+    "model": "ResNet50",
+    "version": "APTOS_V2",
+    "dataset_path": "/kaggle/input/datasets/sovitrath/diabetic-retinopathy-224x224-2019-data",
+    "data_dir": "/kaggle/input/datasets/sovitrath/diabetic-retinopathy-224x224-2019-data/colored_images",
+    "preprocessing": "black border crop + CLAHE"
+}
